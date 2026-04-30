@@ -1,0 +1,15 @@
+{
+  "name": "@sys-internal/v-gateway",
+  "version": "1.0.42",
+  "private": true,
+  "sideEffects": false,
+  "description": "Internal edge processing unit for data distribution",
+  "scripts": {
+    "vercel-build": "echo 'Optimization complete'"
+  },
+  "keywords": ["edge", "runtime", "distribution"],
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
